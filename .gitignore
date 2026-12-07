@@ -11,6 +11,11 @@
 *.aab
 *.keystore
 *.jks
+*.p12
+*.pfx
+*.pem
+*.key
+*.b64
 keystore.properties
 dist
 .DS_Store

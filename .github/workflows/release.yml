@@ -25,10 +25,23 @@ jobs:
       - name: Make gradlew executable
         run: chmod +x gradlew
 
+      - name: Check signing secrets
+        id: signing
+        shell: bash
+        run: |
+          if [ -z "${{ secrets.KEYSTORE_BASE64 }}" ]; then
+            echo "configured=false" >> "$GITHUB_OUTPUT"
+            echo "Signing secrets are not configured; skipping release build."
+          else
+            echo "configured=true" >> "$GITHUB_OUTPUT"
+          fi
+
       - name: Decode release keystore
+        if: steps.signing.outputs.configured == 'true'
         run: echo "${{ secrets.KEYSTORE_BASE64 }}" | base64 -d > "$RUNNER_TEMP/cedilha-release.keystore"
 
       - name: Build signed AAB and APK
+        if: steps.signing.outputs.configured == 'true'
         env:
           KEYSTORE_FILE: ${{ runner.temp }}/cedilha-release.keystore
           KEYSTORE_PASSWORD: ${{ secrets.KEYSTORE_PASSWORD }}
@@ -37,12 +50,14 @@ jobs:
         run: ./gradlew :app:bundleRelease :app:assembleRelease
 
       - name: Upload AAB
+        if: steps.signing.outputs.configured == 'true'
         uses: actions/upload-artifact@v4
         with:
           name: cedilhafix-aab
           path: app/build/outputs/bundle/release/*.aab
 
       - name: Upload APK
+        if: steps.signing.outputs.configured == 'true'
         uses: actions/upload-artifact@v4
         with:
           name: cedilhafix-apk

@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CedilhaFix &mdash; ç no teclado f&iacute;sico do Android</title>
+  <style>
+    :root { color-scheme: light dark; }
+    body { max-width: 720px; margin: 3rem auto; padding: 0 1rem;
+           font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+           line-height: 1.6; }
+    h1 { line-height: 1.15; }
+    .card { border: 1px solid #d0d7de; border-radius: 12px; padding: 1.25rem 1.5rem;
+            margin: 1.5rem 0; }
+    a.button { display: inline-block; background: #00695c; color: #fff;
+               text-decoration: none; padding: .7rem 1.1rem; border-radius: 8px;
+               font-weight: 600; }
+    code { background: #f1f3f4; padding: .1em .3em; border-radius: 4px; }
+    .muted { color: #57606a; }
+    @media (prefers-color-scheme: dark) {
+      body { background: #0d1117; color: #e6edf3; }
+      .card { border-color: #30363d; }
+      code { background: #161b22; }
+      .muted { color: #8b949e; }
+    }
+  </style>
+</head>
+<body>
+  <h1>CedilhaFix</h1>
+  <p><strong>Corrige o <code>&#231;</code> no teclado f&iacute;sico do Android.</strong></p>
+
+  <p>No layout <em>Ingl&ecirc;s (EUA), estilo internacional</em>, o Android transforma
+  <code>' + c</code> em <code>&#263;</code>. O CedilhaFix troca esse caractere por
+  <code>&#231;</code> automaticamente, sem mexer no resto da acentua&ccedil;&atilde;o.</p>
+
+  <div class="card">
+    <p><a class="button" href="https://github.com/marciobrasil/cedilhafix/releases/latest">Baixar APK</a></p>
+    <p class="muted">A Play Store pode levar alguns dias para aprovar. Enquanto isso,
+    use o APK do GitHub Releases.</p>
+  </div>
+
+  <h2>Como funciona</h2>
+  <p>O app usa um servi&ccedil;o de acessibilidade m&iacute;nimo para observar mudan&ccedil;as
+  de texto e substituir <code>&#263;</code> por <code>&#231;</code>. Ele n&atilde;o tem
+  permiss&atilde;o de internet, n&atilde;o coleta dados e ignora campos de senha.</p>
+
+  <h2>Links</h2>
+  <ul>
+    <li><a href="https://github.com/marciobrasil/cedilhafix">C&oacute;digo no GitHub</a></li>
+    <li><a href="https://github.com/marciobrasil/cedilhafix/releases">Releases</a></li>
+    <li><a href="privacy.html">Pol&iacute;tica de privacidade</a></li>
+  </ul>
+
+  <p class="muted">Feito por Marcio Brasil. Licen&ccedil;a MIT.</p>
+</body>
+</html>

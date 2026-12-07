@@ -3,6 +3,10 @@
 Corrige o cedilha em teclados físicos com layout **Inglês (EUA), estilo
 internacional** no Android.
 
+- Repositório: <https://github.com/marciobrasil/cedilhafix>
+- Política de privacidade: <https://marciobrasil.github.io/cedilhafix/privacy.html>
+- Downloads: <https://github.com/marciobrasil/cedilhafix/releases>
+
 No Android, a tecla morta de apóstrofo + `c` produz `ć` (c com acento
 agudo). No Windows, a mesma sequência produz `ç`. Este app usa um
 `AccessibilityService` para trocar automaticamente `ć` por `ç` nos campos

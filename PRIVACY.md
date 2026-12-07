@@ -1,6 +1,6 @@
-# Política de privacidade — Cedilha
+# Política de privacidade — CedilhaFix
 
-O Cedilha não coleta, armazena, vende nem compartilha dados pessoais.
+O CedilhaFix não coleta, armazena, vende nem compartilha dados pessoais.
 
 ## Serviço de acessibilidade
 

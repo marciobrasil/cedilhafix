@@ -1,4 +1,4 @@
-# Cedilha
+# CedilhaFix
 
 Corrige o cedilha em teclados físicos com layout **Inglês (EUA), estilo
 internacional** no Android.

@@ -39,11 +39,12 @@ jobs:
       - name: Upload AAB
         uses: actions/upload-artifact@v4
         with:
-          name: cedilha-aab
+          name: cedilhafix-aab
           path: app/build/outputs/bundle/release/*.aab
 
       - name: Upload APK
         uses: actions/upload-artifact@v4
         with:
-          name: cedilha-apk
+          name: cedilhafix-apk
           path: app/build/outputs/apk/release/*.apk
+

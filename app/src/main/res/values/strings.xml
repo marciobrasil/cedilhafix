@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Cedilha</string>
-    <string name="service_label">Cedilha</string>
+    <string name="app_name">CedilhaFix</string>
+    <string name="service_label">CedilhaFix</string>
     <string name="service_description">Troca automaticamente o c com acento agudo pelo c-cedilha nos campos de texto.</string>
 
-    <string name="title">Cedilha no teclado f\u00edsico</string>
+    <string name="title">CedilhaFix no teclado f\u00edsico</string>
     <string name="disclosure">Este app corrige o cedilha em teclados f\u00edsicos. O Android transforma \' + c em c com acento agudo; este servi\u00e7o troca esse caractere por c-cedilha.\n\nPara funcionar, o app usa o servi\u00e7o de acessibilidade. Ele l\u00ea apenas o texto que muda nos campos de texto e troca \u0107 por \u00e7. Nada \u00e9 enviado para a internet.</string>
     <string name="consent">Entendi e quero ativar o servi\u00e7o</string>
     <string name="open_settings">Abrir acessibilidade</string>
